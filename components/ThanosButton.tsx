@@ -126,6 +126,7 @@ export default function ThanosButton({
                 onClick={handleSnap}
                 className={`${className} ${buttonHidden ? 'invisible' : ''}`}
                 disabled={isSnapping}
+                suppressHydrationWarning
             >
                 {children}
             </button>

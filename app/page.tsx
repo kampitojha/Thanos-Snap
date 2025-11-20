@@ -4,8 +4,8 @@ import ThanosButton from "@/components/ThanosButton";
 
 export default function Home() {
     return (
-        <main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-900 via-indigo-900 to-black">
-            <div className="text-center space-y-12">
+        <main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-900 via-indigo-900 to-black" suppressHydrationWarning>
+            <div className="text-center space-y-12" suppressHydrationWarning>
                 <div className="space-y-4">
                     <h1 className="text-6xl font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-red-400 bg-clip-text text-transparent">
                         Thanos Snap Button
